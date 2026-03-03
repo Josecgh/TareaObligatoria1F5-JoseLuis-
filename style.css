@@ -1,0 +1,38 @@
+* {
+  background-color: brown;
+}
+
+main p, footer p{
+  color: white;
+}
+
+main div {
+  margin-left: 10%;
+  
+  /* img {
+    width: 50%;
+  } */
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 2px solid black;
+}
+th, td {
+  border: 1px solid black;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background-color: #f2f2f2;
+}
+
+form label {
+    background-color: #f2f2f2;
+}
+
+input, select {
+  background-color: antiquewhite;
+}

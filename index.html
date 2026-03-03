@@ -1,2 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Urban Toast</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-<!-- Your content goes here ↓↓↓ -->
+  <nav>
+    <a href="#">HOME</a> | 
+    <a href="#">ABOUT US</a> | 
+    <a href="#">DAILY OFFER</a> | 
+    <a href="mailto:jlcgmieres@gmail.com">CONTACT US</a>
+  </nav>
+
+  <main>
+    <h1>The good breakfast</h1>
+    <p>Here you will find all sorts of delicious treats</p>
+
+    <figure>
+      <video autoplay loop muted controls width="600">
+        <source src="breakfast.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+      <!-- <img src="https://i.postimg.cc/htxcJGB6/ZKkCecn.jpg" alt="Un buen desayuno"> -->
+      <figcaption>Powered by biscuit</figcaption>
+    </figure>
+
+    <p>
+      Our commitment is to use impeccable sourcing and <strong>quality ingredients</strong> to help you code.
+      An ongoing collaboration between the classroom staff and the development team allow us 
+      to iterate our content and give our students the coding 'fruits and vegetables' -mainly 
+      made of JavaScript- that they need to grow as a healthy developer.
+    </p>
+
+    <cite>Good code & good coffee, everyday</cite>
+
+    <section>
+      <h2>Menú</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th colspan="4">Lista de cafés</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Café latte</td>
+            <td>Americano</td>
+            <td>Macchiato</td>
+            <td>Capuccino</td>
+          </tr>
+          <tr>
+            <th colspan="4">Lista de tés</th>
+          </tr>
+          <tr>
+            <td>Earl Grey</td>
+            <td>Green Tea</td>
+            <td colspan="2">Rooibos</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Reservas aquí</h2>
+
+      <form action="#" method="post">
+        <label for="cliente">Cliente:</label>
+        <input id="cliente" type="text" name="cliente" placeholder="Nombre de cliente"><br>
+
+        <label for="opciones">Opciones:</label>
+        <select id="opciones" name="opciones">
+          <option value="snack">Snack</option>
+          <option value="breakfast">Breakfast</option>
+        </select><br>
+
+        <label for="nPersonas">Cantidad de asistentes:</label>
+        <select id="nPersonas" name="nPersonas">
+          <option value="1">1</option>
+          <option value="2">2</option>
+          <option value="3">3</option>
+          <option value="4">4</option>
+        </select><br><br>
+
+        <button type="submit">Reservar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <section>
+      <a href="mailto:jlcgmieres@gmail.com">Contact us</a>
+      <h2>Horario</h2>
+      De <time datetime="09:00">09:00</time>
+      a <time datetime="21:00">21:00</time>.
+      De lunes a viernes.
+    </section>
+
+    <p>From the oven with love</p>
+
+    <p>
+      <a href="https://jigsaw.w3.org/css-validator/check/referer">
+        <img style="border:0;width:88px;height:31px"
+          src="https://jigsaw.w3.org/css-validator/images/vcss"
+          alt="¡CSS Válido!">
+      </a>
+    </p>
+  </footer>
+
+</body>
+</html>
